@@ -1,6 +1,4 @@
-
-
-\# Storage Estimator
+\# Storage Estimator - Main Version
 
 
 
@@ -57,6 +55,4 @@ Ideal transfer time (minutes): 0.6667
 Author: Write your name here
 
 Group: Write your group information here
-
-
 
